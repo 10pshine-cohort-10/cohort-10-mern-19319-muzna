@@ -1,0 +1,7 @@
+{
+  "all": true,
+  "include": ["src/**/*.js"],
+  "exclude": ["src/server.js", "src/db/migrate.js"],
+  "reporter": ["lcov", "text"],
+  "report-dir": "coverage"
+}

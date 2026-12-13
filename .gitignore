@@ -1,0 +1,10 @@
+node_modules/
+.env
+.mysqldata/
+coverage/
+dist/
+logs/
+*.log
+.scannerwork/
+.DS_Store
+.claude

@@ -1,0 +1,39 @@
+{
+  "name": "notes-app-backend",
+  "version": "1.0.0",
+  "description": "Notes App REST API: Express, MySQL, Pino, JWT auth",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js | pino-pretty",
+    "migrate": "node src/db/migrate.js",
+    "test": "mocha \"test/**/*.test.js\" --exit",
+    "test:coverage": "nyc --reporter=lcov --reporter=text npm test",
+    "lint": "eslint src test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5",
+    "pino": "^9.6.0",
+    "pino-http": "^10.3.0",
+    "sanitize-html": "^2.14.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "chai-http": "^4.4.0",
+    "eslint": "^8.57.1",
+    "mocha": "^10.8.2",
+    "nodemon": "^3.1.9",
+    "nyc": "^17.1.0",
+    "pino-pretty": "^13.0.0",
+    "sinon": "^19.0.2"
+  }
+}
